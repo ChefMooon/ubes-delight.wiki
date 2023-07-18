@@ -23,7 +23,7 @@ This wiki will provide details on all items added.
 * Lumpia
 * Tocino
 * Chicken Inasal
-* Chicken Inasal with Sinangag
+* Chicken Inasal Plate
 * Tosilog
 * Bangsilog
 * Sisig
