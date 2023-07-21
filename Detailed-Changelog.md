@@ -21,6 +21,7 @@
     - Wild Ginger Generation
     - Wild Lemongrass Generation
 - Dehydration Mod Integration 
+    - Minecraft 1.20.1 dehydration-1.3.4+1.20.1
     - Minecraft 1.20 dehydration-1.3.4+1.20
     - Minecraft 1.19.2 dehydration-1.3.4
     - Hydrating Drinks
