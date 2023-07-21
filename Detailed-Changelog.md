@@ -20,7 +20,9 @@
     - Wild Garlic Generation
     - Wild Ginger Generation
     - Wild Lemongrass Generation
-- Dehydration Mod Integration (Only Minecraft 1.20 dehydration-1.3.4+1.20)
+- Dehydration Mod Integration 
+    - Minecraft 1.20 dehydration-1.3.4+1.20
+    - Minecraft 1.19.2 dehydration-1.3.4
     - Hydrating Drinks
         - Ube Milk Tea
         - Halo Halo
