@@ -40,6 +40,10 @@ This wiki will provide details on all items added.
 * Ube Polvorone
 * Cookies & Cream Polvorone
 
+**Feast Blocks**
+* Halo Halo Feast
+* Ube Cake
+
 **Drinks**
 * Ube Milk Tea (Night Vision 1min)
 * Halo Halo
