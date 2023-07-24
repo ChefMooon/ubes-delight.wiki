@@ -47,5 +47,5 @@ This wiki will provide details on all items added.
 ### Development
 This mod is currently undergoing continues development and testing. The current state of all recipes may change for version 1.0.0.
 <br>
-* Minecraft 1.20-1.20.1 - 0.1.0
-* Minecraft 1.19.2 - 0.1.0
+* Minecraft 1.20-1.20.1 - 0.1.2
+* Minecraft 1.19.2 - 0.1.2
