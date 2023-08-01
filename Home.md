@@ -16,6 +16,7 @@ This wiki will provide details on all items added.
 * Fish Sauce Bottle (Dolphins Grace 1min)
 * Milk Powder
 * Brown Sugar
+* Lumpia Wrapper
 
 **Food**
 * Sinangag
@@ -41,8 +42,10 @@ This wiki will provide details on all items added.
 * Cookies & Cream Polvorone
 
 **Feast Blocks**
-* Halo Halo Feast
+* Halo Halo
+* Ube Milk Tea
 * Ube Cake
+* Lumpia
 
 **Drinks**
 * Ube Milk Tea (Night Vision 1min)
@@ -51,5 +54,5 @@ This wiki will provide details on all items added.
 ### Development
 This mod is currently undergoing continues development and testing. The current state of all recipes may change for version 1.0.0.
 <br>
-* Minecraft 1.20-1.20.1 - 0.1.2
-* Minecraft 1.19.2 - 0.1.2
+* Minecraft 1.20-1.20.1 - 0.1.3
+* Minecraft 1.19.2 - 0.1.3
