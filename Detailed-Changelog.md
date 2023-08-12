@@ -1,4 +1,79 @@
-### Ube’s Delight V0.1.3
+## Update V0.1.3-p1 Minor Patch
+
+The main purpose of this patch is to address the kalan recipe bug and features a few new items, recipe tweaks, and integrations that were developed this past week.
+
+- Leche Flan Enhancement
+    - Tweaked item texture
+    - Added Feast block
+- New Items
+    - Poisonous Ube
+    - Chopped Ginger
+- c:tea_ingredients/sweet/weak
+    - Sugar, Brown Sugar
+    - Recipes Changed:
+        - Chicken Inasal
+        - Tocino
+        - Ube Milk Tea
+        - Condensed Milk
+        - Leche Flan
+        - Polvoron_all
+        - Ube Cake
+- Recipes using c:crops/garlic and c:crops/ginger have been swapped to c:/vegetables/garlic and c:/vegetables/garlic. Chopped variants have been removed from c:crops, only in c:vegetables. (this is subject to change)
+- Cooking Times, smelting, smoking, and campfire recipe tweaks
+    - Polvorone
+        - smoker: 50
+        - smelting: 100
+        - campfire: 300
+    - Milk Powder
+        - smoker: 100
+        - smelting: 200
+        - campfire: 600
+        - cooking_pot: 200
+    - Brown Sugar
+        - smoker: 100
+        - smelting: 200
+        - campfire: 600
+        - cooking_pot: 200
+- Ube Cake hitbox resizes with texture
+- Some Eating Animation Support
+    - ensure the new built-in resource pack “udsupporteatinganimation” is enabled
+    - This is for testing with more animations to come!
+    - Textures Complete
+        - Ube
+        - Lemongrass
+        - Ginger
+        - Garlic
+        - Lumpia
+        - Tocino
+        - Chicken Inasal
+        - Ube Cookie
+        - Ginger Cookie
+        - Polvorone
+        - Polvorone Pinipig
+        - Polvorone Ube
+        - Polvorone CC
+        - Ube Cake Slice
+        - Leche Flan
+- Extra fish sauce recipe (Suggestion from Sunconure11, thank you!)
+- Mod Compatibility: added recipes to make crops from other mods “choppable”
+    - Note: configuration file may need to be deleted for new configuration to appear, but can be changed using “Mod Menu”
+    - 2 new configuration options to enable/disable extra chopping recipes
+    - Garlic
+        - Bewitchment
+        - Assorted Discoveries
+    - Ginger
+        - SnowySpirit
+
+### Bugs
+- Kalan recipe fix
+- Double comfort Fixed on:
+    - Bulalo, Arroz Caldo, Mechado
+
+
+***
+
+
+## Ube’s Delight V0.1.3
 
 - New Heat Source Block
     - Kalan
@@ -32,7 +107,7 @@
 - 'ubesdelight:blockstates/ube_cake.json' missing model for variant: 'ubesdelight:ube_cake#bites=7’
 - Fixed Generated recipes “group” (1.20 version only)
 
-### V0.1.2-1.20—1.20.1
+## V0.1.2-1.20—1.20.1
 
 - New Halo Halo Feast Block (Texture and Model may change)
     - Needs glass bottle, can be broken with a knife
@@ -83,7 +158,7 @@
     - Tosilog
 
 
-### 0.1.1 Bug fixes and updated mechanics
+## 0.1.1 Bug fixes and updated mechanics
 - Fixed crash when eating; Lumpia, Tocino, Chicken Inasal
 - Food Item Changes
     - Tweaked hunger and saturation values
@@ -99,5 +174,5 @@
 - Wild Crop cutting recipes added
     - Chop sheared wild crops for crops and dye specified.
 
-### 0.1.0 Initial Release
+## 0.1.0 Initial Release
 - Basic features to be documented
