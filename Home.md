@@ -1,13 +1,17 @@
 Welcome to the Ube's Delight wiki!
 
-This wiki will provide details on all items added. 
+This wiki will serve as the main source of information for Ube's Delight. Here details will be provided about; Mod Mechanics, Configuration Options, and Contributing to the project. Please check back with each update as this wiki will be updated with each release. (Basic info only, Wiki Overhaul Coming Soon!)
+
+**V0.1.4** is currently being develop with updates to:
+* Crop design and mechanics
 
 ### Items
 **Crop Items**
 * Ube
 * Ginger
+* Chopped Ginger
 * Garlic
-* Garlic Cloves
+* Chopped Garlic
 * Lemongrass
 * Lemongrass Seeds
 
@@ -45,6 +49,7 @@ This wiki will provide details on all items added.
 * Halo Halo
 * Ube Milk Tea
 * Ube Cake
+* Leche Flan
 * Lumpia
 
 **Drinks**
@@ -52,7 +57,19 @@ This wiki will provide details on all items added.
 * Halo Halo
 
 ### Development
-This mod is currently undergoing continues development and testing. The current state of all recipes may change for version 1.0.0.
-<br>
-* Minecraft 1.20-1.20.1 - 0.1.3
-* Minecraft 1.19.2 - 0.1.3
+This mod is currently undergoing continuous development and testing. The current state of all recipes may change for version 1.0.0.
+
+* Minecraft 1.20-1.20.1 - 0.1.3a
+* Minecraft 1.19.2 - 0.1.3a
+
+### Easter Egg
+Appreciate you reading the wiki and checking out the mod!   
+Here is a spoiler of the future bread types as thanks.
+
+* Pandesal
+* Ube Pandesal
+* Ensaymada
+* Hopia Munggo
+* Hopia Ube
+
+Currently developing a fun way to craft them, watch for them in V0.1.5!
