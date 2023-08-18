@@ -4,6 +4,7 @@ This wiki will serve as the main source of information for Ube's Delight. Here d
 
 **V0.1.4** is currently being develop with updates to:
 * Crop design and mechanics
+* Jungle Crate Variants
 
 ### Items
 **Crop Items**
