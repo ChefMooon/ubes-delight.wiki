@@ -63,7 +63,7 @@ This mod is currently undergoing continuous development and testing. The current
 * Minecraft 1.20-1.20.1 - 0.1.3a
 * Minecraft 1.19.2 - 0.1.3a
 
-### Easter Egg
+**Easter Egg**
 Appreciate you reading the wiki and checking out the mod!   
 Here is a spoiler of the future bread types as thanks.
 
