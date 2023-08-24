@@ -1,3 +1,54 @@
+## Update V0.1.4
+
+- Crop redesign; Ube, Ginger, Garlic, Lemongrass
+- Eating Animations complete for remaining dishes
+    - Sinangag
+    - Kinilaw
+    - Chicken Inasal Plate
+    - Tosilog
+    - Bangsilog
+    - Sisig
+    - Bulalo
+    - Arroz Caldo
+    - Mechado
+    - Halo Halo
+    - Ube Milk Tea
+    - Condensed Milk
+    - Fish Sauce
+    - Chopped Garlic
+    - Chopped Ginger
+- Fabric Seasons compatibility
+    - Ube, Garlic, Ginger
+- More Create Integration
+    - Potato Canon Projectiles
+        - Ube, Poisonous Ube, Garlic, Ginger, Lemongrass
+        - Leche Flan, Leche Flan Slice, Ube Cake, Ube Cake Slice
+    - Milling Recipes
+        - Wild crops
+    - Mixing Recipes
+        - Chopped Garlic and Ginger
+- Mod Menu labels added to translation file
+- Ube Cake and Leche Flan Feast added to
+- Composting Registry Update;
+    - Ube Cake
+    - Ube Cake Slice
+    - Leche Flan
+    - Leche Flan Slice
+- Condensed Milk Bottle and Milk Bottle can be used for milk powder
+- EAT_CAKE_SLICE stat increase on consume from feast
+    - Ube Cake
+    - Leche Flan
+- Comparator output for Feast blocks tested and confirmed
+
+### Bugs
+
+- 1.20.1 Chopped Garlic spelling fixed
+- #5, #6 1.19.2 broken Garlic and recipes fixed
+
+
+***
+
+
 ## Update V0.1.3-p1 Minor Patch
 
 The main purpose of this patch is to address the kalan recipe bug and features a few new items, recipe tweaks, and integrations that were developed this past week.
