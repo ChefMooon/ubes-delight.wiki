@@ -1,3 +1,62 @@
+## Update V0.1.5
+Note: This update is still undergoing testing and cleanup.
+
+- Advancements
+- New Items
+    - Rolling Pin
+    - Bread: Pandesal, Ube Pandesal, Ensaymada, Ube Ensaymada, Hopia Munggo, Hopia Ube
+- New Block
+    - Baking Mat
+        - 26 recipes
+        - REI Support
+- Polvorone recipe change
+    - Now uses the baking mat instead of the furnace to finish, replicate the forming of each cookie instead of baked
+- Integrations
+    - Origins
+        - meat
+        - ignore_diet
+    - Presence Footsteps
+        - Kalan
+        - Baking Mat
+        - Ube Cake
+        - Leche Flan
+        - Halo Halo Bowl
+        - Ube Milk Tea Bowl
+        - Lumpia Platter
+        - Ube Crop
+        - Garlic Crop
+        - Ginger Crop
+        - Lemongrass Crop
+        - Wild Ube
+        - Wild Garlic
+        - Wild Ginger
+        - Wild Lemongrass
+- Wild Flower Update
+    - Ube, Garlic, Ginger can be placed in flower pots
+    - Lemongrass updated
+- Updated Textures
+    - Lemongrass Crop
+    - Ube
+    - Ginger
+    - Garlic
+    - Poisonous Ube
+    - Ube Milk Tea
+    - Lumpia Wrapper
+    - Ube, Ginger Cookie (moved 1 pixel up to match other cookies)
+    - Polvorone
+    - Pinipig Polvorone
+    - Ube Polvorone
+    - Cookies and Cream Polvorone
+    - Icon
+    - Banner
+- Bowl of Drinks updated
+    - Updated Models, textures, and subtitles
+    - Bowl of Halo Halo and Bowl of Ube Milk Tea
+
+
+***
+
+
 ## Update V0.1.4
 
 - Crop redesign; Ube, Ginger, Garlic, Lemongrass
