@@ -6,9 +6,18 @@ Note: This update is still undergoing testing and cleanup.
     - Rolling Pin
     - Bread: Pandesal, Ube Pandesal, Ensaymada, Ube Ensaymada, Hopia Munggo, Hopia Ube
 - New Block
+    - Single Halo Halo
+        - Shift while holding to place
+        - Right click with a Knife to rotate
     - Baking Mat
-        - 26 recipes
+        - 27 recipes
         - REI Support
+- Updated Blocks
+    - Punch Bowl: Halo Halo, Ube Milk Tea
+        - Updated Models, textures, and subtitles
+        - Can now add drinks back
+- Recipes now work with the Vanilla Recipe Book
+    - Also compatible with Recipe Book Delight for the cooking pot
 - Polvorone recipe change
     - Now uses the baking mat instead of the furnace to finish, replicate the forming of each cookie instead of baked
 - Integrations
@@ -39,6 +48,10 @@ Note: This update is still undergoing testing and cleanup.
     - Ube
     - Ginger
     - Garlic
+    - Lemongrass
+    - Ginger Crate
+    - Garlic Crate
+    - Lemongrass Crate
     - Poisonous Ube
     - Ube Milk Tea
     - Lumpia Wrapper
@@ -49,10 +62,7 @@ Note: This update is still undergoing testing and cleanup.
     - Cookies and Cream Polvorone
     - Icon
     - Banner
-- Bowl of Drinks updated
-    - Updated Models, textures, and subtitles
-    - Bowl of Halo Halo and Bowl of Ube Milk Tea
-
+    - Lumpia Feast
 
 ***
 
