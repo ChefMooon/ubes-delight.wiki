@@ -18,6 +18,8 @@ Each Punch Bowl provides 4 servings, when no servings are left the last drops of
 This block gives off a redstone signal that can be interpreted by a redstone comparator. The signal strength depends on the amount of servings in the block. 4 Servings = 4 Signal Strength. (redstone update coming soon)
 
 
+***
+
 ## Leaf Feasts
 
 Leaf Feasts are large versions of consumable items you are able to place, they are on a “Banana Leaf”. 
@@ -31,6 +33,10 @@ The block must be placed to retrieve the servings. When placed, players can use 
 ### Redstone
 
 This block gives off a redstone signal that can be interpreted by a redstone comparator. The signal strength depends on the amount of servings in the block. 3 Servings = 3 Signal Strength. (redstone update coming soon)
+
+
+***
+
 
 ## Cakes and Flan
 
