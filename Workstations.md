@@ -14,7 +14,7 @@ When the correct tool is used on a matching recipe, the recipe will either spawn
 
 The Baking Mat supports 27 recipes.
 
-##Supported Recipes
+### Supported Recipes
 
 Ube’s Delight:
 
