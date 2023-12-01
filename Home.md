@@ -1,10 +1,10 @@
 Welcome to the Ube's Delight wiki!
 
-This wiki will serve as the main source of information for Ube's Delight. Here details will be provided about; Mod Mechanics, Configuration Options, and Contributing to the project. Please check back with each update as this wiki will be updated with each release. (Basic info only, Wiki Overhaul Coming Soon!)
+This wiki will serve as the main source of information for Ube's Delight. Here details will be provided about: Mod Mechanics, Configuration Options, and Contributing to the project. Please check back with each update as this wiki will be updated with each release.
 
-**V0.1.4** is currently being develop with updates to:
-* Crop design and mechanics
-* Jungle Crate Variants
+Main goals of Ube’s Delight
+- Add authentic cuisine from the Philippines with respect and in a similar style to Vanilla and Farmer’s Delight food items
+- Create GUI-less ways to craft Ube’s Delight recipes as well as alternative ways to craft Vanilla items
 
 ### Items
 **Crop Items**
