@@ -7,20 +7,15 @@ Main goals of Ube’s Delight
 - Create GUI-less ways to craft Ube’s Delight recipes as well as alternative ways to craft Vanilla items
 
 ### Development
-This mod is currently undergoing continuous development and testing. The current state of all recipes may change for version 1.0.0.
+As this mod is still in development, it's possible to encounter issues and instabilities. When updating to the latest version:
 
-* Minecraft 1.20-1.20.1 - 0.1.3a
-* Minecraft 1.19.2 - 0.1.3a
+- Back-up your saves
+- Ensure no conflicts before updating Modpacks
+- Report issues [here](https://github.com/ChefMooon/ubes-delight/issues). Appreciate your time!
+
+This mod is currently only available for Fabric, a Forge version will be released for V1.0.0.
 
 **Easter Egg**
 
 Appreciate you reading the wiki and checking out the mod!   
-Here is a spoiler of the future bread types as thanks.
-
-* Pandesal
-* Ube Pandesal
-* Ensaymada
-* Hopia Munggo
-* Hopia Ube
-
-Currently developing a fun way to craft them, watch for them in V0.1.5!
+New Easter Egg Coming Soon!
