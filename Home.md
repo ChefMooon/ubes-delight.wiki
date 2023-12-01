@@ -7,6 +7,7 @@ Main goals of Ube’s Delight
 - Create GUI-less ways to craft Ube’s Delight recipes as well as alternative ways to craft Vanilla items
 
 **Development**
+
 As this mod is still in development, it's possible to encounter issues and instabilities. When updating to the latest version:
 
 - Back-up your saves
