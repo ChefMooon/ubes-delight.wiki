@@ -50,6 +50,12 @@ Fortune only effects the chance output from recipes on the Baking Mat.
 * Lumpia Wrapper
 
 ### Food
+* Pandesal
+* Ube Pandesal
+* Ensaymada
+* Ube Ensaymada
+* Hopia Munggo
+* Hopia Ube
 * Sinangag
 * Kinilaw
 * Lumpia
