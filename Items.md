@@ -1,5 +1,4 @@
 # Items
-To be Updated ...
 
 ## Rolling Pin
 
