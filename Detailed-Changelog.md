@@ -1,5 +1,11 @@
+## Update V0.1.5a
+Minor Update   
+Fixes:
+- Removed empty tooltip from Baking Mat
+
+***
+
 ## Update V0.1.5
-Note: This update is still undergoing testing and cleanup.
 
 - Advancements
 - New Items
