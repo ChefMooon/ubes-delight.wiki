@@ -1,3 +1,11 @@
+## Update V0.1.5b
+Minor Update   
+Fixes:
+- Fixed some food not finishing in cooking pot
+  - Lumpia, Tocino, Chicken Inasal, Leche Flan
+
+***
+
 ## Update V0.1.5a
 Minor Update   
 Fixes:
