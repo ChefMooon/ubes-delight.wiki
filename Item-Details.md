@@ -1,4 +1,4 @@
-# Items
+A Complete list of items can be found [here](https://github.com/ChefMooon/ubes-delight/wiki/Current-Features)
 
 ## Rolling Pin
 
@@ -28,62 +28,4 @@ Rolling Pins are able to receive the following enchantments:
 
 Fortune only effects the chance output from recipes on the Baking Mat.
 
-
 ***
-
-
-### Crop Items
-* Ube
-* Ginger
-* Chopped Ginger
-* Garlic
-* Chopped Garlic
-* Lemongrass
-* Lemongrass Seeds
-
-### Ingredients
-* Condensed Milk Bottle (Speed 1min)
-* Fish Sauce Bottle (Dolphins Grace 1min)
-* Milk Powder
-* Brown Sugar
-* Lumpia Wrapper
-
-### Food
-* Pandesal
-* Ube Pandesal
-* Ensaymada
-* Ube Ensaymada
-* Hopia Munggo
-* Hopia Ube
-* Sinangag
-* Kinilaw
-* Lumpia
-* Tocino
-* Chicken Inasal
-* Chicken Inasal Plate
-* Tosilog
-* Bangsilog
-* Sisig
-* Bulalo
-* Arroz Caldo
-* Mechado
-
-### Sweets
-* Leche Flan
-* Ube Cookie
-* Ginger Cookie
-* Polvorone
-* Pinipig Polvorone
-* Ube Polvorone
-* Cookies & Cream Polvorone
-
-### Feast Blocks
-* Halo Halo
-* Ube Milk Tea
-* Ube Cake
-* Leche Flan
-* Lumpia
-
-### Drinks
-* Ube Milk Tea (Night Vision 1min)
-* Halo Halo

@@ -1,0 +1,106 @@
+A Complete list of blocks can be found [here](https://github.com/ChefMooon/ubes-delight/wiki/Current-Features)
+
+## Punch Bowls
+
+Punch Bowls are large versions of drinks you are able to place, providing multiple drink servings. 
+
+### Usage
+
+- Halo Halo
+- Ube Milk Tea
+
+The block must be placed to retrieve the servings. When placed, with a glass bottle in the main hand, players can use (right click) on the block to retrieve a serving. Servings can also be added back if there is space.
+
+Each Punch Bowl provides 4 servings, when no servings are left the last drops of the contained liquid will remain. The block can be broken with a knife, servings will drop when broken.
+
+### Redstone
+
+This block gives off a redstone signal that can be interpreted by a redstone comparator. The signal strength depends on the amount of servings in the block. 4 Servings = 4 Signal Strength.
+
+***
+
+## Leaf Feasts
+
+Leaf Feasts are large versions of consumable items you are able to place, they are on a “Banana Leaf”. 
+
+### Usage
+
+- Lumpia Feast
+
+The block must be placed to retrieve the servings. When placed, players can use (right click) on the block to retrieve a serving. Each block provides 3 servings of Lumpia, when no servings are left the Leaf will remain. (some way to get leaf back?)
+
+### Redstone
+
+This block gives off a redstone signal that can be interpreted by a redstone comparator. The signal strength depends on the amount of servings in the block. 3 Servings = 3 Signal Strength.
+***
+
+## Cakes and Flan
+
+Cakes and Flan are multi-serving food items that need to be placed before servings can be retrieved.
+
+### Usage
+
+- Ube Cake
+- Leche Flan
+
+The block must be placed to retrieve the slices. When placed, with a knife in the main hand, players can use (right click) on the block to retrieve a slice. Cakes contain 7 slices, Flans contain 5 slices.
+
+### Redstone
+
+This block gives off a redstone signal that can be interpreted by a redstone comparator. The signal strength depends on the amount of servings in the block. 7 Slices = 7 Signal Strength (Flan max 5).
+
+***
+
+## Baking Mat
+
+The Baking Mat is a workstation where players can combine up to 9 items into 1 or more outputs; a matching tool must also be used. A recipe may also contain additional processing stages.
+
+### Usage
+
+**Crafting**
+
+Items can be placed on the Baking Mat by using them on it. It only functions if your off-hand is empty, adding and crafting using your main-hand. Items can be removed when both hands are empty.
+
+When the correct tool is used on a matching recipe, the recipe will either spawn the results or require additional usages of the tool as a recipe can contain additional processing stages. Results will be output towards the lighter coloured side of the Baking Mat, this is to allow the automatic collection of results. The tool receives 1 point of damage for each use.
+
+The Baking Mat supports 27 recipes.
+
+### Supported Recipes
+
+Vanilla and Farmer's Delight recipes have the same recipe input and output with an added chance output to each. Recipe output can be found below. Ube's Delight Recipes can be found [here](https://github.com/ChefMooon/ubes-delight/wiki/Recipes)
+
+Ube’s Delight:
+
+- Ginger Cookie: 8 + 4(25%)
+- Ube Cookie: 8 + 4(25%)
+- Ube Cake: 1 + 1 (50%)
+- Pandesal: 4 + 2(25%)
+- Ube Pandesal: 4 + 2(25%)
+- Ensaymada: 2 + 1(25%)
+- Ube Ensaymada: 2 + 1(25%)
+- Hopia Munggo: 2 + 1(25%)
+- Hopia Ube: 2 + 1(25%)
+- Polvorone: 4 + 2(25%)
+- Pinipig Polvorone: 4 + 2(25%)
+- Ube Polvorone: 4 + 2(25%)
+- Cookies & Cream Polvorone: 4 + 2(25%)
+
+Farmers Delight:
+
+- Wheat Dough(egg): 3 + 1(25%)
+- Wheat Dough(water): 3 + 1(25%)
+- Raw Pasta(egg): 1 + 1(20%)
+- Raw Pasta(water): 2 + 1(20%)
+- Sweet Berry Cookie: 8 + 4(25%)
+- Honey Cookie: 8 + 4(25%)
+- Pie Crust: 1 + 1(25%)
+- Apple Pie: 1 + 1(50%)
+- Sweet Berry Cheesecake: 1 + 1(50%)
+- Chocolate Pie: 1 + 1(50%)
+
+Vanilla:
+
+- Bread: 1 + 1(20%)
+- Cookie: 8 + 4(25%)
+- Pumpkin Pie: 1 + 1(25%)
+- Cake: 1 + 1 (50%)

@@ -6,6 +6,8 @@ Main goals of Ube’s Delight
 - Add authentic cuisine from the Philippines with respect and in a similar style to Vanilla and Farmer’s Delight food items
 - Create GUI-less ways to craft Ube’s Delight recipes as well as alternative ways to craft Vanilla items
 
+Current Features can be found [here](https://github.com/ChefMooon/ubes-delight/wiki/Current-Features).
+
 **Development**
 
 As this mod is still in development, it's possible to encounter issues and instabilities. When updating to the latest version:
@@ -14,9 +16,10 @@ As this mod is still in development, it's possible to encounter issues and insta
 - Ensure no conflicts before updating Modpacks
 - Report issues [here](https://github.com/ChefMooon/ubes-delight/issues). Appreciate your time!
 
-This mod is currently only available for Fabric, a Forge version will be released for V1.0.0.
+This mod is currently only available for Fabric, a Forge version will be released for V1.0.0
 
-**Easter Egg**
+### Links
+Thank you Farmer's Delight Developers and Community!
 
-Appreciate you reading the wiki and checking out the mod!   
-New Easter Egg Coming Soon!
+[Farmer's Delight Fabric](https://modrinth.com/mod/farmers-delight-fabric)<br>
+[Original Forge Farmer's Delight](https://modrinth.com/mod/farmers-delight)
