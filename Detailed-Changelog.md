@@ -1,5 +1,25 @@
 ## Update V0.1.5.3
-Minor Update
+
+Added
+
+- Now Compatible with [Farmer’s Delight Refabricated](https://modrinth.com/mod/farmers-delight-refabricated)(Only Minecraft 1.20.1)
+   - Farmers Delight Refabricated V2.0.10 and above
+- zh_cn Translations added
+- Halo Halo Item Tooltip added
+- minecraft:fishes tag now usable for:
+    - Bangsilog
+    - Kinilaw
+- EMI integration prep
+
+Fixed
+
+- Halo Halo no longer consumes glass bottle
+    - [Issue #15](https://github.com/ChefMooon/ubes-delight/issues/15)
+- Incorrect Criterion
+    - Chicken Inasal
+    - Sinangag
+- Corrected Advancement ud_master item count
+- Fixed some eating animation textures
 
 ***
 
