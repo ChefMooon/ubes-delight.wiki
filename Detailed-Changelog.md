@@ -4,7 +4,7 @@ Added
 
 - Now Compatible with [Farmer’s Delight Refabricated](https://modrinth.com/mod/farmers-delight-refabricated)(Only Minecraft 1.20.1)
    - Farmers Delight Refabricated V2.0.10 and above
-- zh_cn Translations added
+- zh_cn Translations added (Qui_Shui)
 - Halo Halo Item Tooltip added
 - minecraft:fishes tag now usable for:
     - Bangsilog
