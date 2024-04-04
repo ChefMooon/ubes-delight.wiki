@@ -18,8 +18,16 @@ As this mod is still in development, it's possible to encounter issues and insta
 
 This mod is currently only available for Fabric, a Forge version will be released for V1.0.0
 
-### Links
-Thank you Farmer's Delight Developers and Community!
+**Translation**
 
-[Farmer's Delight Fabric](https://modrinth.com/mod/farmers-delight-fabric)<br>
+| Language                | Status  | Version  | Credit            |
+| ----------------------- | ------- | -------- | ----------------- |
+| Chinese(Simplified)     | Done    | 0.1.5.3  | Qiu_Shui          |
+
+### Links
+
+[Farmer's Delight Refabricated](https://modrinth.com/mod/farmers-delight-refabricated)<br>
+[[Deprecated]Farmer's Delight Fabric](https://modrinth.com/mod/farmers-delight-fabric)<br>
 [Original Forge Farmer's Delight](https://modrinth.com/mod/farmers-delight)
+
+Thank you Farmer's Delight Developers and Community!

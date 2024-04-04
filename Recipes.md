@@ -123,7 +123,7 @@ Recipe Format: Inputs (Workstation - Tool/Container) → Outputs
 - Lumpia Feast
     - 3x Lumpia, 3x Leaves (Shaped Crafting) → 1x Lumpia Feast
 
-### Recipe Legend
+### Recipe Legend (tags may be out of date)
 
 Fishes → minecraft:fishes
 
@@ -150,7 +150,7 @@ Sugars → c:tea_ingredients_sweet_weak
 - Sugar
 - Brown Sugar
 
-Vegetables → c:vegetables (finish)
+Vegetables → c:vegetables
 
 - Beetroot
 - Carrot
@@ -164,7 +164,7 @@ Vegetables → c:vegetables (finish)
 - Lemongrass
 - Ube
 
-Grains → c:grain (confirm)
+Grains → c:grain
 
 - Wheat
 - Rice
@@ -179,7 +179,7 @@ Milks → c:milks
 - Milk Bottle
 - Condensed Milk Bottle
 
-Cooked Eggs → c:cooked_eggs (confirm)
+Cooked Eggs → c:cooked_eggs
 
 - Fried Egg
 
