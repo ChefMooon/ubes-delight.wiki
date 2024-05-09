@@ -1,3 +1,13 @@
+## Update V0.1.5.4
+
+- Fixed
+    - Crash with REI Version 12.1.712+
+    - fixed garlic/ginger crate crafting recipe and advancement(always craftable)
+    - Mechado can no longer be crafted with netherwart
+    - Condensed Milk and Ube’s Delight vegetables now usable in FD and other mod recipes([Deprecated] Farmer’s Delight only)
+    - Version number now serVer compliant
+    - zh_cn Fixed some translations
+
 ## Update V0.1.5.3
 
 Added
