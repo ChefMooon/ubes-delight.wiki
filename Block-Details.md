@@ -1,5 +1,22 @@
 A Complete list of blocks can be found [here](https://github.com/ChefMooon/ubes-delight/wiki/Current-Features)
 
+**Page Quick Links**   
+Wild Crops   
+Punch Bowls   
+Leaf Feasts   
+Cakes and Flan
+
+## Wild Crops
+
+All wild crops spawn naturally in the following biomes; Jungle, Bamboo Jungle, and Sparse Jungle. They be found next to specific flowers, and with some Tall Grass.
+
+**Ube:** Wild Ube, Cornflower  
+**Garlic** Wild Garlic, Pink Tulip
+**Ginger:** Wild Ginger, Lily of the Valley 
+**Lemongrass:** Wild Lemongrass, Azure Bluet 
+
+Biomes can be added with datapacks, see here.
+
 ## Punch Bowls
 
 Punch Bowls are large versions of drinks you are able to place, providing multiple drink servings. 

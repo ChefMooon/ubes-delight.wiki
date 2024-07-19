@@ -1,3 +1,109 @@
+## Update V0.2.0
+
+The Great Splitting or Multi-Loader update
+
+Now Compatible with Farmers Delight Forge
+
+These update is still in progress, changes are not final.
+
+### Changed
+
+- Comparator Output Normalized
+    - Ube Cake (x2)
+    - Leche Flan (x2)
+    - Drinkable Feast (x2, maybe x4?)
+    - Lumpia Feast (x2)
+- Lemongrass bone meal min growth increased from 0 to 1
+- Leche Flan/Ube Cake cut slice sound source changed from player to block
+- World Generation Improvements
+    - Wild Ube, Garlic, Ginger, Lemongrass biome spawning can now be configured
+        - Fabric
+            - Biomes can now be added to a Whitelist/Blacklist
+            - data/ubesdelight/tags/worldgen/biome/has_wild_ube_whitelist.json
+            - data/ubesdelight/tags/worldgen/biome/has_wild_ube_blacklist.json
+        - Forge
+            - Biomes can be added to allowed_boimes/denied_biomes
+            - data/ubesdelight/forge/biome_modifier/wild_ube.json
+- Baking Mat
+    - Chance Output Updated
+        - New Behavior
+            - The whole chance output stack will drop after 1 roll
+            - 2(25%) = 2(25%)
+        - Previous Behavior
+            - Each item in the chance output stack had a roll for a chance to drop
+            - 2(25%) = 1x25%, 1x25%
+    - Recipe matching updated
+    - burn time increase to 250 same as 9 pieces of bamboo
+- Kalan Particles Improved
+- Lumpia Collision Shape Improved
+- Wild Crop Spawning Improved: Poppy replaced with Tall Grass
+- Feast/Punch Bowl loot table changed from code to .json
+- Brown Sugar XP from cooking pot now matches smelting/smoking/campfire cooking XP
+- README.md updated to be Fabric/Forge
+- Config Changes
+    - Config now uses MidnightLib Jar-in-Jar
+    - Config will carry over and remove unused options in file
+    - New config will OVERWRITE old config file when you change something for the first time with ModMenu
+    - Removed: ube, garlic, ginger, lemongrass chance
+        - can be configured with datapack (see resources/data/ubesdelight/worldgen/placed_feature/patch_wild_ube.json)
+    - Removed: enableGarlicCompat, enableGingerCompat
+        - Recipes now use common tags always
+    - Detailed Config File change below
+    
+    **new config**   
+    {   
+    "enableUDCropCrates": true,   
+    "farmersBuyUDCrops": true,   
+    "wanderingTraderSellsUDItems": true,   
+    "generateUDChestLoot": true,   
+    "generateWildUbe": true,   
+    "generateWildGarlic": true,   
+    "generateWildGinger": true,   
+    "generateWildLemongrass": true,   
+    "isFoodEffectTooltip": true   
+    }
+    
+    **old config**   
+    {   
+    "enableUDCropCrates": true,   
+    "farmersBuyUDCrops": true,   
+    "wanderingTraderSellsUDItems": true,   
+    "isFoodEffectTooltip": true,   
+    "generateUDChestLoot": true,   
+    "generateWildUbe": true,   
+    "chanceWildUbe": 50,   
+    "generateWildGarlic": true,   
+    "chanceWildGarlic": 80,   
+    "generateWildGinger": true,   
+    "chanceWildGinger": 80,   
+    "generateWildLemongrass": true,   
+    "chanceWildLemongrass": 80,   
+    "enableGarlicCompat": false,   
+    "enableGingerCompat": false   
+    }   
+    
+- Language file changes (more to document)
+    - ubesdelight.container.halo_halo_feast → ubesdelight.container.punch_bowl
+    - Config Modmenu → MidnightConfig (a few changes)
+
+### Removed
+
+- Cutting recipe advancements removed (should not exist)
+- Baking Mat recipe advancements removed (not needed)
+- Garlic and Ginger Chopping Compatibility Recipes Removed
+    - Also removed custom condition and config settings
+- Direct ModMenu integration removed
+    - MidnightLib has built-in support
+
+**Forge Only**
+
+- Snowy Spirit Compatibility
+    - can chop ginger into Chopped Ginger
+
+**Outstanding TODO**
+
+- Add extra language files to multi-loader
+
 ## Update V0.1.5.4
 
 - Fixed
