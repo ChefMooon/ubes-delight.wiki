@@ -18,10 +18,12 @@ These update is still in progress, changes are not final.
 - World Generation Improvements
     - Wild Ube, Garlic, Ginger, Lemongrass biome spawning can now be configured
         - Fabric
+            - Uses c:jungle should improve compatibility with World Gen mods
             - Biomes can now be added to a Whitelist/Blacklist
             - data/ubesdelight/tags/worldgen/biome/has_wild_ube_whitelist.json
             - data/ubesdelight/tags/worldgen/biome/has_wild_ube_blacklist.json
         - Forge
+            - Uses minecraft:jungle, minecraft:bamboo_jungle, minecraft:sparse_jungle
             - Biomes can be added to allowed_boimes/denied_biomes
             - data/ubesdelight/forge/biome_modifier/wild_ube.json
 - Baking Mat
@@ -40,6 +42,7 @@ These update is still in progress, changes are not final.
 - Feast/Punch Bowl loot table changed from code to .json
 - Brown Sugar XP from cooking pot now matches smelting/smoking/campfire cooking XP
 - README.md updated to be Fabric/Forge
+- Presence Footsteps Support now uses Built-in Resource Pack (must be enabled)
 - Config Changes
     - Config now uses MidnightLib Jar-in-Jar
     - Config will carry over and remove unused options in file
