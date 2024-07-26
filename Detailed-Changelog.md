@@ -34,6 +34,7 @@ This is a preview of upcoming changes, these update is still in progress, change
             - data/ubesdelight/forge/biome_modifier/wild_ube.json
      - Poppy replaced with Tall Grass
 - Baking Mat
+    - Hopper and Comparator Compatibility
     - Chance Output Updated
         - New Behavior
             - The whole chance output stack will drop after 1 roll
