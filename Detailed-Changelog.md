@@ -6,6 +6,12 @@ Now Compatible with Farmers Delight Forge 1.20.1. This version also features a f
 
 This is a preview of upcoming changes, these update is still in progress, changes are not final.
 
+### Added
+- Recipe Viewer Integrations
+    - JEI and EMI now supported
+- WTHIT/WAILA Integration
+    - Punch Bowl Servings
+
 ### Changed
 
 - Comparator Output Normalized
@@ -26,6 +32,7 @@ This is a preview of upcoming changes, these update is still in progress, change
             - Uses minecraft:jungle, minecraft:bamboo_jungle, minecraft:sparse_jungle
             - Biomes can be added to allowed_boimes/denied_biomes
             - data/ubesdelight/forge/biome_modifier/wild_ube.json
+     - Poppy replaced with Tall Grass
 - Baking Mat
     - Chance Output Updated
         - New Behavior
@@ -38,7 +45,6 @@ This is a preview of upcoming changes, these update is still in progress, change
     - Burn time increase to 250 same as 9 pieces of bamboo
 - Kalan Particles Improved
 - Lumpia Collision Shape Improved
-- Wild Crop Spawning Improved: Poppy replaced with Tall Grass
 - Feast/Punch Bowl loot table changed from code to .json
 - Brown Sugar XP from cooking pot now matches smelting/smoking/campfire cooking XP
 - README.md updated to be Fabric/Forge
@@ -83,12 +89,69 @@ This is a preview of upcoming changes, these update is still in progress, change
     "chanceWildLemongrass": 80,   
     "enableGarlicCompat": false,   
     "enableGingerCompat": false   
-    }   
-    
-- Language file changes (more to document)
-    - ubesdelight.container.halo_halo_feast → ubesdelight.container.punch_bowl
+    }  
+- Lemongrass now compatible with Fabric Seasons 
+- Language file changes
     - Config Modmenu → MidnightConfig (a few changes)
-- Lemongrass now compatible with Fabric Seasons
+    - Changed
+        - itemGroup.ubesdelight.group -> itemGroup.ubesdelight
+        - ubesdelight.container.halo_halo_feast -> ubesdelight.container.punch_bowl
+    - Added
+        - block.ubesdelight.garlic_crop: Garlic Crop
+        - block.ubesdelight.ginger_crop: Ginger Crop
+        - block.ubesdelight.ube_crop: Ube Crop
+        - config.waila.plugin_ubesdelight: Ube's Delight
+        - config.waila.plugin_ubesdelight.punchbowl_servings: Punch Bowl Servings
+        - emi.category.ubesdelight.baking_mat: Baking Mat
+        - itemGroup.ubesdelight: Ube's Delight
+        - ubesdelight.midnightconfig.category.client: Client Settings
+        - ubesdelight.midnightconfig.category.common: Common Settings
+        - ubesdelight.midnightconfig.enableUDCropCrates: Enable UD Crop Crates
+        - ubesdelight.midnightconfig.farmersBuyUDCrops: Farmers Buy UD Crops
+        - ubesdelight.midnightconfig.generateUDChestLoot: Should this mod add its seeds as extra chest loot across Minecraft?
+        - ubesdelight.midnightconfig.generateWildGarlic: Generate wild garlic in jungles?
+        - ubesdelight.midnightconfig.generateWildGinger: Generate wild ginger in jungles?
+        - ubesdelight.midnightconfig.generateWildLemongrass: Generate wild lemongrass in jungles?
+        - ubesdelight.midnightconfig.generateWildUbe: Generate wild ube in jungles?
+        - ubesdelight.midnightconfig.isFoodEffectTooltip: Should meal and drink tooltips display which effects they provide?
+        - ubesdelight.midnightconfig.title: Ube's Delight Settings
+        - ubesdelight.midnightconfig.wanderingTraderSellsUDItems: Wandering Trader Sells UD Items
+        - ubesdelight.midnightconfig.worldGenerationSettings: World generation
+        - ubesdelight.rei.info.garlic: Garlic can be commonly found as a wild plant in jungles.
+        - ubesdelight.rei.info.ginger: Ginger can be commonly found as a wild plant in jungles.
+        - ubesdelight.rei.info.lemongrass: Lemongrass can be commonly found as a wild plant in jungles.
+        - ubesdelight.rei.info.ube: Ube can be commonly found as a wild plant in jungles.
+        - ubesdelight.tooltip.waila.punchbowl_servings: Servings
+
+    - Removed
+        - ubesdelight.modmenu.category.wildgarlicgen: 
+        - ubesdelight.modmenu.category.wildgingergen: 
+        - ubesdelight.modmenu.category.wildlemongrassgen: 
+        - ubesdelight.modmenu.category.wildubegen: 
+        - ubesdelight.modmenu.option.enableGarlicCompat: 
+        - ubesdelight.modmenu.option.enableGingerCompat: 
+        - ubesdelight.modmenu.option.enableudcropcrates: 
+        - ubesdelight.modmenu.option.farmersbuyudcrops: 
+        - ubesdelight.modmenu.option.foodEffectTooltip: 
+        - ubesdelight.modmenu.option.generateUDChestLoot: 
+        - ubesdelight.modmenu.option.wanderingtradersellsuditems: 
+        - ubesdelight.modmenu.option.wildgen: 
+        - ubesdelight.modmenu.title: 
+        - ubesdelight.modmenu.title.clientsettings: 
+        - ubesdelight.modmenu.title.gamesettings: 
+        - ubesdelight.modmenu.title.integration: 
+        - ubesdelight.modmenu.title.worldgeneration: 
+        - ubesdelight.modmenu.tooltip.enableGarlicCompat: 
+        - ubesdelight.modmenu.tooltip.enableGingerCompat: 
+        - ubesdelight.modmenu.tooltip.enableudcropcrates: 
+        - ubesdelight.modmenu.tooltip.farmersbuyudcrops: 
+        - ubesdelight.modmenu.tooltip.foodEffectTooltip: 
+        - ubesdelight.modmenu.tooltip.generateUDChestLoot: 
+        - ubesdelight.modmenu.tooltip.wanderingtradersellsuditems: 
+        - ubesdelight.modmenu.tooltip.wildgarlicgen: 
+        - ubesdelight.modmenu.tooltip.wildgingergen: 
+        - ubesdelight.modmenu.tooltip.wildlemongrassgen: 
+        - ubesdelight.modmenu.tooltip.wildubegen: 
 
 ### Removed
 
