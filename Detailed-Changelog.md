@@ -2,9 +2,9 @@
 
 The Great Splitting or Multi-Loader update
 
-Now Compatible with Farmers Delight Forge
+Now Compatible with Farmers Delight Forge 1.20.1. This version also features a file restructure to match more closely to the Original Farmer’s Delight and is rewritten using Parchment mappings to allow for better multi-platform compatibility.
 
-These update is still in progress, changes are not final.
+This is a preview of upcoming changes, these update is still in progress, changes are not final.
 
 ### Changed
 
