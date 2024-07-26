@@ -11,7 +11,7 @@ These update is still in progress, changes are not final.
 - Comparator Output Normalized
     - Ube Cake (x2)
     - Leche Flan (x2)
-    - Drinkable Feast (x2, maybe x4?)
+    - Drinkable Feast (x2)
     - Lumpia Feast (x2)
 - Lemongrass bone meal min growth increased from 0 to 1
 - Leche Flan/Ube Cake cut slice sound source changed from player to block
@@ -35,7 +35,7 @@ These update is still in progress, changes are not final.
             - Each item in the chance output stack had a roll for a chance to drop
             - 2(25%) = 1x25%, 1x25%
     - Recipe matching updated
-    - burn time increase to 250 same as 9 pieces of bamboo
+    - Burn time increase to 250 same as 9 pieces of bamboo
 - Kalan Particles Improved
 - Lumpia Collision Shape Improved
 - Wild Crop Spawning Improved: Poppy replaced with Tall Grass
@@ -88,6 +88,7 @@ These update is still in progress, changes are not final.
 - Language file changes (more to document)
     - ubesdelight.container.halo_halo_feast → ubesdelight.container.punch_bowl
     - Config Modmenu → MidnightConfig (a few changes)
+- Lemongrass now compatible with Fabric Seasons
 
 ### Removed
 

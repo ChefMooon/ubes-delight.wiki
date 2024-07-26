@@ -1,5 +1,12 @@
 If the item has a “*” this means it is a tag that accepts multiple items, see [Legend](https://github.com/ChefMooon/ubes-delight/wiki/Recipes#recipe-legend).
 
+***
+
+**FAQ**
+- As of V0.1.5 Polvorone is first made in the Cooking Pot then finished on the Baking Mat
+
+***
+
 Recipe Format: Inputs (Workstation - Tool/Container) → Outputs
 
 ### Crop Items
