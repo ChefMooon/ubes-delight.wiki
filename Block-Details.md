@@ -4,7 +4,7 @@ A Complete list of blocks can be found [here](https://github.com/ChefMooon/ubes-
 [Wild Crops](https://github.com/ChefMooon/ubes-delight/wiki/Block-Details#wild-crops)   
 [Punch Bowls](https://github.com/ChefMooon/ubes-delight/wiki/Block-Details#punch-bowls)   
 [Leaf Feasts](https://github.com/ChefMooon/ubes-delight/wiki/Block-Details#leaf-feasts)   
-[Cakes and Flan](https://github.com/ChefMooon/ubes-delight/wiki/Block-Details#cakes-and-flans)
+[Cakes and Flan](https://github.com/ChefMooon/ubes-delight/wiki/Block-Details#cakes-and-flan)
 
 ## Wild Crops
 
