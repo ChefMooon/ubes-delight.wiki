@@ -12,11 +12,11 @@ A Complete list of blocks can be found [here](https://github.com/ChefMooon/ubes-
 All wild crops spawn naturally in the following biomes; Jungle, Bamboo Jungle, and Sparse Jungle. They be found next to specific flowers, and with some Tall Grass.
 
 **Ube:** Wild Ube, Cornflower  
-**Garlic** Wild Garlic, Pink Tulip
-**Ginger:** Wild Ginger, Lily of the Valley 
+**Garlic** Wild Garlic, Pink Tulip  
+**Ginger:** Wild Ginger, Lily of the Valley  
 **Lemongrass:** Wild Lemongrass, Azure Bluet 
 
-Biomes can be added with datapacks, see here.
+Biomes can be added with datapacks, see here(datapack info coming soon).
 
 ## Punch Bowls
 
