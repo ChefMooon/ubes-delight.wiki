@@ -6,6 +6,8 @@ Planning to add the following language files pending some updates
 - zh_tw
 - es_mx
 
+***
+
 ## Update V0.2.0-beta-1
 
 The Great Splitting or Multi-Loader update
@@ -164,6 +166,8 @@ Now Compatible with Farmers Delight Forge 1.20.1. This version also features a f
 - Snowy Spirit Compatibility
     - can chop ginger into Chopped Ginger
 
+***
+
 ## Update V0.1.5.4
 
 - Fixed
@@ -173,6 +177,8 @@ Now Compatible with Farmers Delight Forge 1.20.1. This version also features a f
     - Condensed Milk and Ube’s Delight vegetables now usable in FD and other mod recipes([Deprecated] Farmer’s Delight only)
     - Version number now serVer compliant
     - zh_cn Fixed some translations
+
+***
 
 ## Update V0.1.5.3
 
