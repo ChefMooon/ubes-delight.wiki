@@ -1,4 +1,4 @@
-## Update V0.2.0
+## Update V0.2.0 (In-Progress)
 
 This version will add/update some language files, as well as fix any bugs.
 
