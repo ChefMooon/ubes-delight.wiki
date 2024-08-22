@@ -18,6 +18,17 @@ All wild crops only spawn naturally in the following biomes; Jungle, Bamboo Jung
 
 Biomes can be added with datapacks, see here(datapack info coming soon).
 
+As of V0.2.0 Wild Crop spawning can be changed with datapacks
+- Fabric
+    - Uses c:jungle
+    - Biomes can now be added to a Whitelist/Blacklist
+    - data/ubesdelight/tags/worldgen/biome/has_wild_ube_whitelist.json
+    - data/ubesdelight/tags/worldgen/biome/has_wild_ube_blacklist.json
+- Forge
+    - Uses minecraft:jungle, minecraft:bamboo_jungle, minecraft:sparse_jungle
+    - Biomes can be added to allowed_boimes/denied_biomes
+    - data/ubesdelight/forge/biome_modifier/wild_ube.json
+
 ## Punch Bowls
 
 Punch Bowls are large versions of drinks you are able to place, providing multiple drink servings. 
@@ -33,7 +44,7 @@ Each Punch Bowl provides 4 servings, when no servings are left the last drops of
 
 ### Redstone
 
-This block gives off a redstone signal that can be interpreted by a redstone comparator. The signal strength depends on the amount of servings in the block. 4 Servings = 4 Signal Strength.
+This block gives off a redstone signal that can be interpreted by a redstone comparator. The signal strength depends on the amount of servings in the block. 4 Servings = 8 Signal Strength.
 
 ***
 
@@ -49,7 +60,7 @@ The block must be placed to retrieve the servings. When placed, players can use 
 
 ### Redstone
 
-This block gives off a redstone signal that can be interpreted by a redstone comparator. The signal strength depends on the amount of servings in the block. 3 Servings = 3 Signal Strength.
+This block gives off a redstone signal that can be interpreted by a redstone comparator. The signal strength depends on the amount of servings in the block. 3 Servings = 6 Signal Strength.
 ***
 
 ## Cakes and Flan
@@ -65,7 +76,7 @@ The block must be placed to retrieve the slices. When placed, with a knife in th
 
 ### Redstone
 
-This block gives off a redstone signal that can be interpreted by a redstone comparator. The signal strength depends on the amount of servings in the block. 7 Slices = 7 Signal Strength (Flan max 5).
+This block gives off a redstone signal that can be interpreted by a redstone comparator. The signal strength depends on the amount of servings in the block. 7 Slices = 14 Signal Strength (Flan max 10).
 
 ***
 
@@ -82,6 +93,10 @@ Items can be placed on the Baking Mat by using them on it. It only functions if 
 When the correct tool is used on a matching recipe, the recipe will either spawn the results or require additional usages of the tool as a recipe can contain additional processing stages. Results will be output towards the lighter coloured side of the Baking Mat, this is to allow the automatic collection of results. The tool receives 1 point of damage for each use.
 
 The Baking Mat supports 27 recipes.
+
+### Redstone
+
+This block gives off a redstone signal that can be interpreted by a redstone comparator. The signal strength depends on the amount of items in the block. 9 Items = 9 Signal Strength. A Dispenser with a Rolling Pan can also be used.
 
 ### Supported Recipes
 
