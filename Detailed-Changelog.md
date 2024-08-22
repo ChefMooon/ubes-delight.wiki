@@ -97,7 +97,19 @@ This is a preview of upcoming changes, these update is still in progress, change
     - Changed
         - itemGroup.ubesdelight.group -> itemGroup.ubesdelight
         - ubesdelight.container.halo_halo_feast -> ubesdelight.container.punch_bowl
-    - Added
+        - ubesdelight.modmenu.category.wildgarlicgen -> ubesdelight.midnightconfig.generateWildGarlic
+        - ubesdelight.modmenu.category.wildgingergen -> ubesdelight.midnightconfig.generateWildGinger
+        - ubesdelight.modmenu.category.wildlemongrassgen -> ubesdelight.midnightconfig.generateWildLemongrass
+        - ubesdelight.modmenu.category.wildubegen -> ubesdelight.midnightconfig.generateWildUbe
+        - ubesdelight.modmenu.option.enableudcropcrates -> ubesdelight.midnightconfig.enableUDCropCrates
+        - ubesdelight.modmenu.option.farmersbuyudcrops -> ubesdelight.midnightconfig.farmersBuyUDCrops
+        - ubesdelight.modmenu.option.foodEffectTooltip -> ubesdelight.midnightconfig.isFoodEffectTooltip
+        - ubesdelight.modmenu.option.generateUDChestLoot -> ubesdelight.midnightconfig.generateUDChestLoot
+        - ubesdelight.modmenu.option.wanderingtradersellsuditems -> ubesdelight.midnightconfig.wanderingTraderSellsUDItems
+        - ubesdelight.modmenu.title.worldgeneration -> ubesdelight.midnightconfig.worldGenerationSettings
+        - ubesdelight.modmenu.title.clientsettings -> ubesdelight.midnightconfig.category.client
+
+    - Added 
         - block.ubesdelight.garlic_crop: Garlic Crop
         - block.ubesdelight.ginger_crop: Ginger Crop
         - block.ubesdelight.ube_crop: Ube Crop
@@ -105,19 +117,8 @@ This is a preview of upcoming changes, these update is still in progress, change
         - config.waila.plugin_ubesdelight.punchbowl_servings: Punch Bowl Servings
         - emi.category.ubesdelight.baking_mat: Baking Mat
         - itemGroup.ubesdelight: Ube's Delight
-        - ubesdelight.midnightconfig.category.client: Client Settings
         - ubesdelight.midnightconfig.category.common: Common Settings
-        - ubesdelight.midnightconfig.enableUDCropCrates: Enable UD Crop Crates
-        - ubesdelight.midnightconfig.farmersBuyUDCrops: Farmers Buy UD Crops
-        - ubesdelight.midnightconfig.generateUDChestLoot: Should this mod add its seeds as extra chest loot across Minecraft?
-        - ubesdelight.midnightconfig.generateWildGarlic: Generate wild garlic in jungles?
-        - ubesdelight.midnightconfig.generateWildGinger: Generate wild ginger in jungles?
-        - ubesdelight.midnightconfig.generateWildLemongrass: Generate wild lemongrass in jungles?
-        - ubesdelight.midnightconfig.generateWildUbe: Generate wild ube in jungles?
-        - ubesdelight.midnightconfig.isFoodEffectTooltip: Should meal and drink tooltips display which effects they provide?
         - ubesdelight.midnightconfig.title: Ube's Delight Settings
-        - ubesdelight.midnightconfig.wanderingTraderSellsUDItems: Wandering Trader Sells UD Items
-        - ubesdelight.midnightconfig.worldGenerationSettings: World generation
         - ubesdelight.rei.info.garlic: Garlic can be commonly found as a wild plant in jungles.
         - ubesdelight.rei.info.ginger: Ginger can be commonly found as a wild plant in jungles.
         - ubesdelight.rei.info.lemongrass: Lemongrass can be commonly found as a wild plant in jungles.
@@ -125,23 +126,12 @@ This is a preview of upcoming changes, these update is still in progress, change
         - ubesdelight.tooltip.waila.punchbowl_servings: Servings
 
     - Removed
-        - ubesdelight.modmenu.category.wildgarlicgen: 
-        - ubesdelight.modmenu.category.wildgingergen: 
-        - ubesdelight.modmenu.category.wildlemongrassgen: 
-        - ubesdelight.modmenu.category.wildubegen: 
         - ubesdelight.modmenu.option.enableGarlicCompat: 
         - ubesdelight.modmenu.option.enableGingerCompat: 
-        - ubesdelight.modmenu.option.enableudcropcrates: 
-        - ubesdelight.modmenu.option.farmersbuyudcrops: 
-        - ubesdelight.modmenu.option.foodEffectTooltip: 
-        - ubesdelight.modmenu.option.generateUDChestLoot: 
-        - ubesdelight.modmenu.option.wanderingtradersellsuditems: 
         - ubesdelight.modmenu.option.wildgen: 
         - ubesdelight.modmenu.title: 
-        - ubesdelight.modmenu.title.clientsettings: 
         - ubesdelight.modmenu.title.gamesettings: 
         - ubesdelight.modmenu.title.integration: 
-        - ubesdelight.modmenu.title.worldgeneration: 
         - ubesdelight.modmenu.tooltip.enableGarlicCompat: 
         - ubesdelight.modmenu.tooltip.enableGingerCompat: 
         - ubesdelight.modmenu.tooltip.enableudcropcrates: 
