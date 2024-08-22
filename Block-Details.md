@@ -9,7 +9,7 @@ A Complete list of blocks can be found [here](https://github.com/ChefMooon/ubes-
 
 ## Wild Crops
 
-All wild crops spawn naturally in the following biomes; Jungle, Bamboo Jungle, and Sparse Jungle. They be found next to specific flowers, and with some Tall Grass.
+All wild crops only spawn naturally in the following biomes; Jungle, Bamboo Jungle, and Sparse Jungle. They can be found next to specific flowers, and some with Tall Grass.
 
 **Ube:** Wild Ube, Cornflower  
 **Garlic** Wild Garlic, Pink Tulip  

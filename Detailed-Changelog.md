@@ -1,10 +1,16 @@
 ## Update V0.2.0
 
+This version will add/update some language files, as well as fix any bugs.
+
+Planning to add the following language files pending some updates
+- zh_tw
+- es_mx
+
+## Update V0.2.0-beta-1
+
 The Great Splitting or Multi-Loader update
 
 Now Compatible with Farmers Delight Forge 1.20.1. This version also features a file restructure to match more closely to the Original Farmer’s Delight and is rewritten using Parchment mappings to allow for better multi-platform compatibility.
-
-This is a preview of upcoming changes, these update is still in progress, changes are not final.
 
 ### Added
 - Recipe Viewer Integrations
@@ -157,10 +163,6 @@ This is a preview of upcoming changes, these update is still in progress, change
 
 - Snowy Spirit Compatibility
     - can chop ginger into Chopped Ginger
-
-**Outstanding TODO**
-
-- Add extra language files to multi-loader
 
 ## Update V0.1.5.4
 
