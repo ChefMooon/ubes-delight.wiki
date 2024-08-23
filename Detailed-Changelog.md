@@ -8,6 +8,13 @@ Planning to add the following language files pending some updates
 
 ***
 
+## Update V0.2.0-beta-2
+
+### Fixed
+- Fixed crop drop bug [Issue #22](https://github.com/ChefMooon/ubes-delight/issues/22): Ube, Garlic, Ginger, and Lemongrass crops now drop items when broken at all growth stages
+
+***
+
 ## Update V0.2.0-beta-1
 
 The Great Splitting or Multi-Loader update
