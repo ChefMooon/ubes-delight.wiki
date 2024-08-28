@@ -1,10 +1,6 @@
 ## Update V0.2.0 (In-Progress)
 
-This version will add/update some language files, as well as fix any bugs.
-
-Planning to add the following language files pending some updates
-- zh_tw
-- es_mx
+This version will add/update a few features, as well as fix any bugs.
 
 ***
 
