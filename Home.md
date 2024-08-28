@@ -8,7 +8,7 @@ Main goals of Ube’s Delight
 
 Current Features can be found [here](https://github.com/ChefMooon/ubes-delight/wiki/Current-Features).
 
-**Development**
+### Development
 
 As this mod is still in development, it's possible to encounter issues and instabilities. When updating to the latest version:
 
@@ -18,11 +18,23 @@ As this mod is still in development, it's possible to encounter issues and insta
 
 This mod is currently only available for Fabric, a Forge version will be released for V1.0.0
 
-**Translation**
+### Compatible Versions
+As of V0.2.0 Ube's Delight is compatible with the following versions of Minecraft and Farmer's Delight
+
+**Minecraft 1.20-1.20.1**
+- Farmer's Delight ( [Modrinth](https://modrinth.com/mod/farmers-delight) | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/farmers-delight) )
+- Farmer's Delight Fabric ( [Modrinth](https://modrinth.com/mod/farmers-delight-fabric) | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/farmers-delight-fabric) )
+- Farmer's Delight Refabricated ( [Modrinth](https://modrinth.com/mod/farmers-delight-refabricated) | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/farmers-delight-refabricated) )
+
+### Translation
 
 | Language                | Status  | Version  | Credit            |
 | ----------------------- | ------- | -------- | ----------------- |
-| Chinese(Simplified)     | Done    | 0.1.5.3  | Qiu_Shui          |
+| zh_cn                   | Done    | 0.1.5.3  | Qiu_Shui          |
+| ru_ru                   | Done    | 0.2.0    | mpustovoi         |
+| em_mx                   | Partial | 0.2.0    | TheLegendofSaram  |
+
+Greatly appreciate all translations!
 
 ### Links
 
