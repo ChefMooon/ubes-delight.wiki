@@ -8,6 +8,31 @@ Planning to add the following language files pending some updates
 
 ***
 
+## Update V0.2.0-beta-3
+
+### Added
+- Partial es_mx translation (Thank you TheLegendofSaram!)
+- Partial zh_tw translation (Thank you Ylite-cola!)
+- Complete ru_ru translation (Thank you mpustovoi!) (not documented in V0.2.0-beta-1)
+
+### Updated
+- Complete zh_cn translation (Thank you Qiu_Shui!)
+
+### Fixed
+
+**Fabric/Forge**
+
+- Fixed Composters Can Compost Nothing [Issue #23](https://github.com/ChefMooon/ubes-delight/issues/23)
+- Fixed players unable to connect to server
+    - Fixed “p_130086” is null on connect
+
+**Forge Only**
+
+- Fixed a server startup crash
+    - Fixed “Failed to register automatic subscribers.”
+
+***
+
 ## Update V0.2.0-beta-2
 
 ### Fixed
