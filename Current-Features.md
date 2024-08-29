@@ -1,3 +1,15 @@
+## Summary
+
+Current items and blocks:
+
+- 31 Food items
+- 2 Drink items
+- 1 Workstation (27 Recipe's)
+- 4 Crops (Wild Variants)
+- 6 Food related blocks
+- 5 Decorative blocks
+
+
 ### Items
 ( [Details](https://github.com/ChefMooon/ubes-delight/wiki/Item-Details) | [Recipe's](https://github.com/ChefMooon/ubes-delight/wiki/Recipes) )
 

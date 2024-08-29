@@ -29,3 +29,15 @@ Rolling Pins are able to receive the following enchantments:
 Fortune only effects the chance output from recipes on the Baking Mat.
 
 ***
+
+### Villager and Wandering Trader Trades
+- Wandering Trader
+    - 1 Emerald for 1 Ube
+    - 1 Emerald for 1 Garlic
+    - 1 Emerald for 1 Ginger
+    - 1 Emerald for 1 Lemongrass Seed
+- Farmer (Level 1)
+    - 26 Ube for 1 Emerald
+    - 26 Garlic for 1 Emerald
+    - 26 Ginger for 1 Emerald
+    - 20 Lemongrass for 1 Emerald
