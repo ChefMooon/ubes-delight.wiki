@@ -1,4 +1,4 @@
-A Complete list of items can be found [here](https://github.com/ChefMooon/ubes-delight/wiki/Current-Features)
+A Complete list of items can be found [here](https://github.com/ChefMooon/ubes-delight/wiki/Current-Features#items)
 
 ## Rolling Pin
 

@@ -1,4 +1,4 @@
-A Complete list of blocks can be found [here](https://github.com/ChefMooon/ubes-delight/wiki/Current-Features)
+A Complete list of blocks can be found [here](https://github.com/ChefMooon/ubes-delight/wiki/Current-Features#blocks)
 
 **Page Quick Links**   
 [Wild Crops](https://github.com/ChefMooon/ubes-delight/wiki/Block-Details#wild-crops)   
