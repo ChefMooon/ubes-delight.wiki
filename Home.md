@@ -21,6 +21,10 @@ This mod is currently only available for Fabric, a Forge version will be releas
 ### Compatible Versions
 As of V0.2.0 Ube's Delight is compatible with the following versions of Minecraft and Farmer's Delight
 
+**Minecraft 1.21-1.21.1**
+- Farmer's Delight ( [Modrinth](https://modrinth.com/mod/farmers-delight) | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/farmers-delight) )
+- Farmer's Delight Refabricated ( [Modrinth](https://modrinth.com/mod/farmers-delight-refabricated) | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/farmers-delight-refabricated) )
+
 **Minecraft 1.20-1.20.1**
 - Farmer's Delight ( [Modrinth](https://modrinth.com/mod/farmers-delight) | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/farmers-delight) )
 - Farmer's Delight Fabric ( [Modrinth](https://modrinth.com/mod/farmers-delight-fabric) | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/farmers-delight-fabric) )
