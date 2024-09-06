@@ -1,4 +1,31 @@
-## Update V0.2.0
+## Update 1.21.1-0.2.0-beta-2
+
+### Added
+- missing tag translations
+  - needs a bit more testing, let me know if I am missing any!
+- cookies added to c:foods/cookie tag
+
+### Fixed
+- Fixed unable to launch on Minecraft 1.21.1 (Thank you VaporeonScripts!) [fabric only]
+- Fixed leafy greens tag and Lumpia recipe
+
+***
+
+## Update 1.21.1-0.2.0-beta-1
+
+Initial Minecraft 1.21 Release!
+
+Crops can be used to breed animals (Minecraft 1.21+ only)
+  - Chicken and Parrot Food
+    - Lemongrass Seeds
+  - Pig Food
+    - Ube, Garlic, Ginger, Lemongrass
+  - Rabbit Food
+    - Ginger Lemongrass
+
+***
+
+## Update 1.20.1-0.2.0
 
 A version for Minecraft 1.21-1.21.1 supporting Farmer's Delight NeoForge and Fabric has also been released!
 
