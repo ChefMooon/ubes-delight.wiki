@@ -1,6 +1,19 @@
-## Update V0.2.0 (In-Progress)
+## Update V0.2.0
 
-This version will add/update a few features, as well as fix any bugs.
+A version for Minecraft 1.21-1.21.1 supporting Farmer's Delight NeoForge and Fabric has also been released!
+
+### Added
+- Added Polvorone variants to composting registry
+  - polvorone, povorone_pinipig, polvorone_ube, polvorone_cc
+
+### Updated
+- Halo Halo block can now be picked up with tools enchanted with silk touch
+
+### Fixed
+- Halo Halo tooltip
+- Wandering Trader trade xp and maxTrades corrected
+- Lemongrass and Lemongrass Seed trades corrected
+- Wild Lemongrass can be Bonemealed
 
 ***
 
