@@ -1,3 +1,19 @@
+## Update 1.21.1-0.2.0
+
+### Changed
+- recipes using c:foods/raw_fish now use c:foods/safe_raw_fish
+
+### Fixed
+- Fixed Kalan Recipe (thank you bunpril and AfterNate!)
+- Fixed pack_format in udpresencefootsteps and udsupporteatinganimation resource packs
+  - Eating Animation and Presence Footsteps support is **Fabric Only**
+  - The Resource pack will appear for NeoForge users, but it will not change any sounds (I will continue to test and update if this changes)
+
+**NeoForge Only**
+- Fixed baking mat 9th slot not clearing after craft
+
+***
+
 ## Update 1.21.1-0.2.0-beta-2
 
 ### Added
