@@ -1,3 +1,31 @@
+## Update 1.21.1-0.2.1
+
+### Changed
+- Updated MidnightLib version 1.6.2 -> 1.6.4
+- Translations
+  - Minor zh_cn update (Thank you QiuShui, Dovisutu, and SLimeSB!)
+  - Adding non translated missing entries to es_mx, ru_ru, zh_tw
+
+### Fixed
+- Potted Wild Ube, Garlic, and Ginger now drop items when broken
+
+**NeoForge Only**
+- Potted Wild Ube, Garlic, and Ginger now render properly
+
+## Update 1.20.1-0.2.1
+
+### Changed
+- Translations
+  - Minor zh_cn update (Thank you QiuShui, Dovisutu, and SLimeSB!)
+
+### Fixed
+- Potted Wild Ube, Garlic, and Ginger now drop items when broken
+
+**NeoForge Only**
+- Potted Wild Ube, Garlic, and Ginger now render properly
+
+***
+
 ## Update 1.21.1-0.2.0
 
 ### Changed
