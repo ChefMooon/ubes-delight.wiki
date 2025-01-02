@@ -48,19 +48,55 @@ This block gives off a redstone signal that can be interpreted by a redstone co
 
 ***
 
-## Leaf Feasts
+## Glass Cup
 
-Leaf Feasts are large versions of consumable items you are able to place, they are on a “Banana Leaf”. 
+This is a placeable version of drinks. It can contain 1-4 servings and face any direction.
 
 ### Usage
 
-- Lumpia Feast
+**Supported Drinks**
+- Halo Halo
+- Ube Milk Tea
 
-The block must be placed to retrieve the servings. When placed, players can use (right click) on the block to retrieve a serving. Each block provides 3 servings of Lumpia, when no servings are left the Leaf will remain. (some way to get leaf back?)
+**Placing**
+- Shift-Right Click on a block to place.
+
+**Picking Up**
+- Right-Click the placed Glass Cup with an empty hand to pick up. 
+
+**Rotating**
+- Right-Click the placed Glass Cup with any tool to rotate.
+
+***
+
+## Leaf Feasts
+
+Leaf Feasts are large versions of consumable items you are able to place, they are on a “Banana Leaf”. This block has 3 main shapes End, Middle, and Tip.
+When placed beside each other and facing the same direction these blocks will connect.
+
+The block can contain 3-6 servings depending on the shape:
+- Middle = 6
+- End/Tip = 3
+
+This block has special varaints that can be created by adding(right-click) an edible food item.
+
+**Universal Variant**   
+Created when adding any item that is edible. Can display 1-6 items depending on shape.
+
+**Special Variants**   
+Created when adding a valid item. 
+
+**Valid items**: Lumpia, Ensaymada, Ube Ensaymada, Pandesal, Ube Pandesla, Hopia Munggo, Hopia Ube, Sinangag, Cooked Rice, Fried Rice
+
+Notes
+- Sinangag, Cooked Rice, and Fried Rice
+    - Bowls are required to take a serving
+    - When broken will only drop the Leaf Feast
 
 ### Redstone
 
-This block gives off a redstone signal that can be interpreted by a redstone comparator. The signal strength depends on the amount of servings in the block. 3 Servings = 6 Signal Strength.
+This block gives off a redstone signal that can be interpreted by a redstone comparator. The signal strength depends on the amount of servings in the block. 6 Servings = 12 Signal Strength.
+
 ***
 
 ## Cakes and Flan

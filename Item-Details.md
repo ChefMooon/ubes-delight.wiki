@@ -6,11 +6,22 @@ The Rolling Pin is a new tool, primarily used to craft recipes on the Baking Mat
 
 ### Crafting
 
-Rolling Pins are made from 2 sticks and a wooden fence.
+Rolling Pins come in 5 tiers, each offering varying durability. They are crafted using 2 sticks and the material of your choice.
 
-![craft_wood_rolling_pin](https://i.imgur.com/ec4lTqH.png)
+Crafting Details:
+- Wooden Rolling Pin: Crafted using any type of fence as the material.
+- Netherite Rolling Pin: Upgraded from a Diamond Rolling Pin using a Smithing Table and Netherite Ingot.
+- Other Tiers: Crafted using their respective ingots (e.g., Iron, Gold, or Diamond).
 
+**Durability**
 - Wood Rolling Pin (131 Durability)
+- Iron Rolling Pin (250 Durability)
+- Gold Rolling Pin (32 Durability)
+- Diamond Rolling Pin (1561 Durability)
+- Netherite Rolling Pin (2031 Durability)
+
+**Wood Rolling Pin Recipe**
+![craft_wood_rolling_pin](https://i.imgur.com/ec4lTqH.png)
 
 ### Usage
 
@@ -27,6 +38,10 @@ Rolling Pins are able to receive the following enchantments:
 - Mending, Unbreaking III, Fortune III
 
 Fortune only effects the chance output from recipes on the Baking Mat.
+
+### Compatibility
+
+**Better Combat:** This weapon will use the mace animation
 
 ***
 
