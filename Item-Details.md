@@ -10,7 +10,7 @@ Rolling Pins come in 5 tiers, each offering varying durability. They are crafted
 
 Crafting Details:
 - Wooden Rolling Pin: Crafted using any type of fence as the material.
-- Netherite Rolling Pin: Upgraded from a Diamond Rolling Pin using a Smithing Table and Netherite Ingot.
+- Netherite Rolling Pin: Upgraded from a Diamond Rolling Pin using a Smithing Tetmplate and Netherite Ingot in a Smithing Table.
 - Other Tiers: Crafted using their respective ingots (e.g., Iron, Gold, or Diamond).
 
 **Durability**
@@ -21,6 +21,7 @@ Crafting Details:
 - Netherite Rolling Pin (2031 Durability)
 
 **Wood Rolling Pin Recipe**
+
 ![craft_wood_rolling_pin](https://i.imgur.com/ec4lTqH.png)
 
 ### Usage
