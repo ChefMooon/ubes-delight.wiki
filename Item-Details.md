@@ -8,7 +8,7 @@ The Rolling Pin is a new tool, primarily used to craft recipes on the Baking Mat
 
 Rolling Pins come in 5 tiers, each offering varying durability. They are crafted using 2 sticks and the material of your choice.
 
-Crafting Details:
+**Crafting Details:**
 - Wooden Rolling Pin: Crafted using any type of fence as the material.
 - Netherite Rolling Pin: Upgraded from a Diamond Rolling Pin using a Smithing Tetmplate and Netherite Ingot in a Smithing Table.
 - Other Tiers: Crafted using their respective ingots (e.g., Iron, Gold, or Diamond).
