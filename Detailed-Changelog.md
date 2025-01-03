@@ -1,4 +1,18 @@
 
+## Update 0.3.1
+
+- Lumpia Platter
+  - Corrected name to Lumpia Leaf Feast
+  - Fixed Loot Table
+
+### Translation Changes
+
+**Changed**
+
+"block.ubesdelight.lumpia_feast": "Lumpia Platter",   
+➡️   
+"block.ubesdelight.lumpia_feast": "Lumpia Leaf Feast",
+
 ## Update 0.3.0
 
 ### **1.21.1 & 1.20.1**
