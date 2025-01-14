@@ -1,4 +1,26 @@
 
+## Update 0.3.2
+
+### Changed
+
+- Rolling Pins 
+  - Crafting Category changed to "equipment"
+  - Advancement no longer uses stick, ingot/gem instead
+- Bottle Textures Updated: Condensed Milk, Fish Sauce
+
+**1.21.1 Only**
+- Milk Powder can now be crafted from Milk Bucket and Farmer's Delight Milk Bottle
+
+### Fixed
+
+**1.20.1 Fabric Only**
+- [Deprecated] Farmer's Delight [Fabric] Compatibility fixed
+
+**1.20.1 Forge Only**
+- Iron, Gold, Diamond, and Netherite Rolling Pins can now be crafted
+
+***
+
 ## Update 0.3.1
 
 - Lumpia Platter
